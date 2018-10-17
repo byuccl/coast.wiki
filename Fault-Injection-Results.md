@@ -5,3 +5,7 @@ The current results are shown below.  Detailed descriptions of the benchmarks, m
 ![](https://github.com/byuccl/coast/blob/master/docs/images/fault_injection_results.png)
 
 ![](https://github.com/byuccl/coast/blob/master/docs/images/fault_injection_results2.png)
+
+![](https://github.com/byuccl/coast/blob/master/docs/images/fault_injection_results3.png)
+
+![](https://github.com/byuccl/coast/blob/master/docs/images/fault_injection_results4.png)
